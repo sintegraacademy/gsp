@@ -1,0 +1,44 @@
+@import "../../css/bootstrap.min.css";
+@import "../../css/style.css";
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Brand company name - GARUDA SYSTRAIN PROBETECH */
+.brand-company-name {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.brand-company-name .brand-blue {
+  color: #3366CC;
+}
+.brand-company-name .brand-orange {
+  color: #ED7D31;
+}
+
+/* Navbar mobile: hamburger sejajar dengan logo di kanan */
+.navbar .navbar-brand img {
+  height: 50px;
+}
+@media (min-width: 992px) {
+  .navbar .navbar-brand img {
+    height: 70px;
+  }
+  .w-lg-auto {
+    width: auto !important;
+  }
+}
+
+/* Navbar links disabled (hapus class ini untuk mengaktifkan kembali) */
+.nav-link-disabled {
+  pointer-events: none;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
